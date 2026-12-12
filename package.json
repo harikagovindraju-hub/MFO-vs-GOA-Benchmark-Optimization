@@ -1,0 +1,9 @@
+{
+  "name": "mfo-vs-goa-benchmark-optimization",
+  "private": true,
+  "scripts": {
+    "start": ".\\start.bat",
+    "frontend": "npm --prefix frontend run dev",
+    "backend": ".\\.venv\\Scripts\\python.exe -m uvicorn backend.main:app --host 127.0.0.1 --port 8000"
+  }
+}
